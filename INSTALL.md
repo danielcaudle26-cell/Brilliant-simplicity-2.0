@@ -1,6 +1,6 @@
 # Installation — release candidate
 
-This is a planned repository-based distribution, not an official public ChatGPT Plugin Directory listing. The package needs the original icon and a successful installation check before release.
+This is a planned repository-based distribution, not an official public ChatGPT Plugin Directory listing. The original icon has been recovered and included. A successful desktop installation check remains outstanding.
 
 ## Supported desktop route
 
