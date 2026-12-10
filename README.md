@@ -8,7 +8,7 @@ The collection includes recognizing consequential relationships, following evide
 
 Brilliant Simplicity emerged from practical collaboration and has shown useful contributions in that setting. It is not a guarantee of correct results or an established improvement in every task or model. Ordinary reasoning is often enough; the skills are available when they can contribute.
 
-**Pre-release status:** This candidate contains all original text files from 2.0.0, but the referenced original PNG has not arrived. Do not install this candidate as a complete Codex package until that file is present and installation has been checked.
+**Pre-release status:** This candidate contains all 19 original text files from 2.0.0 and the recovered original artwork. Desktop installation has not yet been verified. The repository remains private during preparation.
 
 ## Installation (intended after release verification)
 
