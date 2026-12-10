@@ -1,0 +1,6 @@
+interface:
+  display_name: Release Working Scaffolding
+  short_description: Release finished scaffolding
+  default_prompt: Determine whether this working carrier still owns unique value; release it if its job is finished.
+policy:
+  allow_implicit_invocation: true

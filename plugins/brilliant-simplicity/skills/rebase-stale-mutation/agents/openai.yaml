@@ -1,0 +1,6 @@
+interface:
+  display_name: Rebase Stale Mutation
+  short_description: Rebase stale mutations
+  default_prompt: Rebase this mutation on the actual current receiver before execution.
+policy:
+  allow_implicit_invocation: true

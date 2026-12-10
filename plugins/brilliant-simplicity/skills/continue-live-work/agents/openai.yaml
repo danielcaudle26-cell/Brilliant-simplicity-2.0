@@ -1,0 +1,6 @@
+interface:
+  display_name: Continue Live Work
+  short_description: Recover what work is actually live now
+  default_prompt: Continue from the actual live undertaking after interruption, correction, milestone completion, or legitimate stopping without letting recency, an inherited plan, or a dormant branch choose the mission.
+policy:
+  allow_implicit_invocation: true

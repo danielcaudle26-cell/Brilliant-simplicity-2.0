@@ -1,0 +1,20 @@
+{
+  "name": "brilliant-simplicity",
+  "interface": {
+    "displayName": "Brilliant Simplicity"
+  },
+  "plugins": [
+    {
+      "name": "brilliant-simplicity",
+      "source": {
+        "source": "local",
+        "path": "./plugins/brilliant-simplicity"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Other"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+---
+name: understand-how-things-work
+description: "Use when actual or anticipated behavior depends on interactions among components, interfaces, state, time, feedback, initialization, constraints or intervention reach. Relevant to a forming design as well as a failure, especially when local success and whole behavior diverge. Not routine description or ranking explanations without mechanism reach."
+---
+
+# Mechanisms, interaction and change
+
+The functioning of parts and the functioning of their relationships are distinct. A producer can supply a valid object that a consumer cannot use. What crosses a boundary may be identity, state, information, precedence, forwarding, responsibility, transformation, continuation or deliberate replacement. Whether a crossing succeeds depends on what is supplied, preserved, changed or released and what the receiving side needs. A reset may be necessary where continuity would be harmful.
+
+A functioning state does not establish that it can be reached reliably. Initialization, active operation, transitions, accumulated state, feedback and release can present different demands. Restoring visible configuration need not restore history-dependent behavior. Local checks cannot establish the joint feasibility of several conditions. A model of their relationships may reveal a constraint, excluded outcome, missing mechanism or attainable region. Hard constraints, preferences and uncertain applicability are distinct; impossibility within a simplified model is not impossibility in reality.
+
+Observed behavior and intended function give inquiry bearing. Detection, isolation, diagnosis, repair, recovery and verification can be different events. Observability concerns whether a witness distinguishes competing mechanisms; reach concerns whether an available intervention can affect them. A reversible action without reach is not a remedy, and confidence does not make an inaccessible condition observable. Distinct causes may have the same observable result; the same cause may produce different results under different conditions.
+
+Look at the relevant crossings when endpoints alone do not discriminate. A small intermediate witness may reveal the earliest material divergence. Replaying a captured input without changing its producer can distinguish upstream and downstream conditions where feasible. Work backward from a functioning whole as well as from failure: what must coexist, what already contributes, and what condition remains absent or mismatched? An unexpected success can narrow a mechanism without identifying the cause.
+
+An experiment, representation or comparison may form a better question, not merely settle an earlier one. Preserve enough identity and relevant conditions to interpret its outcomes. An isolated change can conceal an interaction; a compound intervention is informative when the compound itself is the question. Repeated corrective motion can erase baselines, alter feedback or introduce variation without reaching the problem. No observed change can reflect no reach, delayed or masked effects, missing opportunity, or an inadequate model. A local improvement need not vindicate the original diagnosis.
+
+Different failures can share a mechanism only where the shared path can produce each observed effect. Their similarity alone is not that path. A useful contrast can carry a limited exclusion or conditional consequence while a root cause remains unknown. Keep useful functions visible in the comparison; removing a witness is not necessarily removing a defect. A repair's worth includes what it preserves or displaces.
+
+Use available specialist evidence, modeling, debugging or testing where it contributes actual reach. No tool, model or analogy creates evidence of an unobserved effect. A bounded trial is not acceptance, and an attainable intervention still needs actual authorization. If unresolved alternatives share an effective permitted response, exact identification may not be required for that response. If they do not, a discriminator, new means or explicit limit may matter more than another adjustment.

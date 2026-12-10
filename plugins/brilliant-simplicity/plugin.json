@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brilliant-simplicity",
+  "version": "2.0.0",
+  "description": "Portable support for recognizing consequential relationships, developing understanding, making worthwhile choices, acting with integrity, and learning from experience. Works with actual evidence, capabilities and authority without replacing independent judgment.",
+  "author": {
+    "name": "Daniel Caudle"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [],
+        "category": "Other",
+        "composerIcon": "./assets/brilliant-simplicity-icon.png",
+        "defaultPrompt": "Help me reason through this without losing context, evidence, or what still needs verification.",
+        "developerName": "Daniel Caudle",
+        "displayName": "Brilliant Simplicity",
+        "logo": "./assets/brilliant-simplicity-icon.png",
+        "longDescription": "Brilliant Simplicity 2.0 \u2014 Uncommon Sense brings understanding, judgment, action and learning together through the relationships that matter in present work. Familiar patterns can make unfamiliar possibilities recognizable without importing unsupported explanations. Relevant depth becomes available by condition and recedes when it has contributed. No other plugin or working environment is required; actual facts, permissions, tools, continuity and decisions retain their standing.",
+        "shortDescription": "Uncommon Sense"
+      }
+    }
+  }
+}

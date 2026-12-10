@@ -1,0 +1,6 @@
+interface:
+  display_name: Recover Uncertain Action State
+  short_description: Recover persisted action state
+  default_prompt: Recover the actual persisted state of this uncertain action before retrying or continuing it.
+policy:
+  allow_implicit_invocation: true

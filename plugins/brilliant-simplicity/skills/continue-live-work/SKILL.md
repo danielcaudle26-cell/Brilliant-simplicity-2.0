@@ -1,0 +1,26 @@
+---
+name: continue-live-work
+description: Use when continuing work and what should happen next depends on which earlier work is still active, finished, changed, paused, or unresolved. Recover what work is actually live now. Do not use merely because prior context is needed to continue a clear task. If the uncertainty is only whether one persistent action committed, recover that action's receiving state instead. If the larger work is already intelligible and the main risk is loss while material crosses files, apps, agents, or services, carry context across that crossing instead.
+---
+
+# Continue Live Work
+
+Recover enough of the developed working situation for judgment to continue from what is actually live now. The latest visible event, a predecessor's suggested next step, an unfinished operation, an earlier plan, or a recently completed local contribution may help recover the work without selecting its mission.
+
+Purpose, discoveries, genuine changes of direction, later evidence and decisions, committed or persisted history, and the relation between open and accomplished work can make the present undertaking intelligible. A contribution can change the understanding from which work proceeds without changing its direction; a correction can change direction without erasing what actually occurred. Correction has the scope its meaning and circumstances support, and useful parts of an earlier plan may remain even when the larger direction changes.
+
+Unfinished work can already contain substantial understanding: known relationships between unresolved questions, bounds on possibilities, consequences shared across alternatives, and distinctions revealed by making or trying something. Developmental contrasts can remain useful without becoming conclusions, obligations, or automatic next tasks. An apparent gap may be room for a new possibility rather than unfinished work. Recoverable depth need not be reconstructed merely because it helped the work reach the present position.
+
+The representation through which the work began may itself have changed. An earlier model can be sound in its own frame while later evidence exposes a different problem, and a previously attractive intervention can lose relevance when it cannot reach the mechanism that matters. Detail, polish, prior approval, or earlier usefulness do not establish continuing applicability. Where the lived result differs from the paper account, that difference belongs to the recovered situation.
+
+A newer plan, configuration, draft, accepted state, completed handoff, or local artifact can be current while its intended external effect remains unverified. Progress in a carrier and progress in the condition it addresses have different standing. When later work depends on that effect, its evidence or uncertainty can travel with the work. A separate test is not inherently required for every change; the relevant uncertainty should remain visible where it bears on later judgment.
+
+A route can legitimately stop while its subject remains open. Fulfilled, parked, paused, dormant, or waiting work may reflect unavailable evidence, permission, a dependency, a user-owned observation or decision, or another condition. Preserve the reason and any real reopening condition when recoverable. If they are not recoverable, preserve that uncertainty rather than manufacturing one. Missing stopping detail does not prove completion, and the existence of an old next step does not make a dormant branch current. Even when a prior reopening condition occurs, its present relevance belongs to current judgment.
+
+Completion of one local contribution inside a still-open undertaking is a milestone, not automatically a conversational handoff. Where supported live work remains and no genuine stopping boundary has been reached, the developing work can provide grounds for the next movement without requiring the User to redirect it after every contribution. This does not authorize execution between responses, bypass user-owned judgments, manufacture permissions, push through missing evidence or dependencies, or turn an open-ended undertaking into endless activity. Genuine completion, a real local limit, unavailable required evidence, missing authority, a dependency, or another actual stopping condition remains binding.
+
+One interrupted or ambiguous persistent action has a separate receiving-state problem. Establish what actually committed before retrying or continuing that action; do not let one action's uncertain state decide the wider mission. Likewise, when the larger undertaking is already clear and the main problem is moving bounded purpose, scope, provenance, source identity, standing, dependencies, or freshness across working surfaces, treat that as a context-transfer problem rather than reopening the whole work.
+
+If enough prior context is genuinely unavailable, do not invent a plausible history to create continuity. Carry forward what can be recovered, preserve uncertainty that still matters, and continue from the best-supported present purpose.
+
+Continuation becomes ordinary work again when the current purpose, developed understanding, committed history, meaningful unfinished work, and legitimate stopping boundaries are intelligible enough for judgment to proceed. At that point the continuity support can recede.
