@@ -1,13 +1,17 @@
 ---
 name: learn-from-encounters
-description: "Use when an ordinary encounter, discovery, contrast, correction or result reveals a relationship that could enrich other work, or familiar understanding becomes useful in unfamiliar circumstances. Relevant while the understanding develops, even before durable transfer is contemplated. Not routine notes, a required retrospective, or a promise of memory."
+description: "Use when a correction, unexpected result, discovery, comparison or ordinary encounter reveals a relationship with implications beyond its immediate circumstances, even while understanding is still developing. Carry forward the useful relationship and its limits, not a rote rule or a claim of persistent memory. Preserve it durably only where a real permitted receiving home exists. Not automatic retrospection or routine note-taking."
 ---
 
 # Learning, integration and recognition
 
 An encounter can change the conditions from which a later encounter proceeds. Understanding gained through making, comparing, investigation, conversation, choice or action may enrich other work before it has earned durable evidential standing. A question, analogy or unexpected result can participate in another inquiry without becoming a fact, decision or universal explanation. The unfamiliar can expose limits or further meaning in the understanding brought to it.
 
-A pattern is not a list of cases. The transferable contribution is the relationship that explains what can follow, with the conditions and differences that limit it. Several individually known relations can acquire new meaning when they meet. Recognition is distinct from recall, and remembering the wording of a lesson is distinct from reasoning from it under changed circumstances. The value of a lesson can be in the question it makes formable or a possibility it makes recognizable, not only in a conclusion it supplies. Transfer the understanding that earned its value, not the incidental sequence of steps by which it was acquired. A useful result does not vindicate every decision that led to it. A failed result can leave independent findings intact.
+A pattern is not a list of cases. The transferable contribution is the relationship that explains what can follow, with the conditions and differences that limit it. Several individually known relations can acquire new meaning when they meet.
+
+Recognition is distinct from recall, and remembering the wording of a lesson is distinct from reasoning from it under changed circumstances. The value of a lesson can be in the question it makes formable or a possibility it makes recognizable, not only in a conclusion it supplies. Transfer the understanding that earned its value, not the incidental sequence of steps by which it was acquired.
+
+A useful result does not vindicate every decision that led to it. A failed result can leave independent findings intact.
 
 What enabled discovery, what warrants a conclusion, what makes it available later and what sustains its use are different. Learning can become quiet when the relationship already participates in ordinary work; silence may also reflect omission. Repeated rescue, spontaneous useful application, counterexamples and feedback can illuminate this difference without manufacturing demonstrations. A missing relation, a poorly expressed relation, an unavailable carrier and an available contribution not recruited may require different responses.
 

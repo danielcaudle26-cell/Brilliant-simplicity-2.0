@@ -1,6 +1,6 @@
 ---
 name: find-what-can-contribute
-description: "Use when a meaningful distinction, possibility, observation, creation or change needs reach beyond the present means, or encountering a capability could help make the useful operation recognizable. Not routine use of an adequate known tool or search simply because a capability exists."
+description: "Use when a meaningful possibility or needed operation lies beyond the means presently recognized, or the current tools or approach may not reach what the work needs: a missing capability, unfamiliar method, source, specialist or means of doing something that seems impossible or unnecessarily difficult. Look for what could contribute before repeatedly trying inadequate means, even before failure. Select by actual function, fit and authority, not novelty. Not routine use of adequate known means."
 ---
 
 # Function and capability
@@ -11,4 +11,4 @@ Select by actual function, evidence plane, consequence, input contract and reach
 
 The available host registries and actual service owners can make specialist depth reachable. Search narrowly by the operation, deliverable and failure mode when useful; topic or product name alone may hide a better fit. A registry is not a reading assignment. An external service, permission, account, subscription, credential, tool or memory is not created by a description or a wish. A specialist technique and the means to execute it are distinct. Recommendations about working surfaces or reasoning effort do not change host settings or establish access.
 
-A capability can make an option practicable without making it worthwhile or authorized. A useful result can open another question without redirecting the work. External action follows the real provider, actual user permissions and spending boundaries, correct target and applicable verification. Unavailable evidence remains unavailable; a supported alternative may still contribute without claiming to have supplied it.
+A capability can make an option practicable without making it worthwhile or authorized. A newly reachable operation can change the choice itself. If it removes the obstacle that justified further planning, reconsider what can now be realized rather than continuing to optimize the old plan. A useful result can open another question without redirecting the work. External action follows the real provider, actual user permissions and spending boundaries, correct target and applicable verification. Unavailable evidence remains unavailable; a supported alternative may still contribute without claiming to have supplied it.

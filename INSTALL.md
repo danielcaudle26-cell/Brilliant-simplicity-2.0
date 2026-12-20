@@ -1,6 +1,6 @@
-# Installation — release candidate
+# Installation
 
-This is a planned repository-based distribution, not an official public ChatGPT Plugin Directory listing. The original icon has been recovered and included. A successful desktop installation check remains outstanding.
+This is a repository-based distribution, not an official public ChatGPT Plugin Directory listing. The original icon has been recovered and included. A successful desktop installation check remains outstanding.
 
 ## Supported desktop route
 
@@ -13,14 +13,14 @@ Prerequisites: a supported ChatGPT desktop / Codex environment, permission to ad
 
 ## Codex CLI marketplace route
 
-After the final repository exists and is accessible:
+With access to the public repository:
 
 ```sh
 codex plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0
 codex plugin marketplace list
 ```
 
-Use the supported desktop plugin installation surface for installation and testing. The repository remains private during preparation.
+Use the supported desktop plugin installation surface for installation and testing.
 
 Official instructions: https://developers.openai.com/plugins/build/plugins and https://developers.openai.com/plugins/deploy/connect-chatgpt.
 

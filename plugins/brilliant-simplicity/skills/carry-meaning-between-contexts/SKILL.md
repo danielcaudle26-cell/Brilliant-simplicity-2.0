@@ -1,6 +1,6 @@
 ---
 name: carry-meaning-between-contexts
-description: "Use when meaning is being represented or carried between people, agents, artifacts, services or working contexts and its form, recoverable depth, scope, identity, provenance, purpose or consequences materially affect later understanding. Not routine writing, formatting or context transfer with no material loss."
+description: "Use when handing work between agents or sessions, briefing a recipient, summarizing a source others will rely on, compacting context or moving material across files or services, where meaning, purpose, identity, provenance, scope, caveats or recoverable depth could materially affect later understanding or judgment. Preserve what the receiver actually needs. Not routine communication or transfer without material loss."
 ---
 
 # Meaning, expression and continuity across contexts

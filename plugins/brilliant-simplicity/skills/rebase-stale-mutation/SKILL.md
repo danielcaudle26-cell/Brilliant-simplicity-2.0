@@ -1,6 +1,6 @@
 ---
 name: rebase-stale-mutation
-description: Use when a prepared file replacement, patch, edit bundle, transaction, or mutation candidate was built from an earlier receiver state and the destination may have changed before execution. If the candidate no longer has a job, this is not a rebase problem. If the action may already have committed, establish its persisted receiving state before rebasing.
+description: "Use when a prepared patch, replacement, edit bundle or transaction was based on an earlier receiver state and the destination may have changed before execution, including concurrent edits or version conflicts. Reconcile the still-warranted change with the actual current receiver. Not for abandoned candidates; if an action may already have committed, recover that state first."
 ---
 
 # Rebase Stale Mutation

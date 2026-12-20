@@ -1,4 +1,4 @@
-# Brilliant Simplicity 2.0.0 — Uncommon Sense
+# Brilliant Simplicity 2.1.0 — Uncommon Sense
 
 A free, portable collection of 12 skills for AI-assisted understanding, judgment, action and learning. The skills support independent reasoning, not a compulsory workflow. No external server, separate account, or other plugin is required by these skills.
 
@@ -8,9 +8,9 @@ The collection includes recognizing consequential relationships, following evide
 
 Brilliant Simplicity emerged from practical collaboration and has shown useful contributions in that setting. It is not a guarantee of correct results or an established improvement in every task or model. Ordinary reasoning is often enough; the skills are available when they can contribute.
 
-**Pre-release status:** This candidate contains all 19 original text files from 2.0.0 and the recovered original artwork. Desktop installation has not yet been verified. The repository remains private during preparation.
+**Release status:** Version 2.1.0 incorporates refined recognition cues and skill understanding developed through practical work and cross-platform review. Independent native recruitment and desktop installation remain unverified.
 
-## Installation (intended after release verification)
+## Installation
 
 The repository is arranged as a Codex local marketplace. On supported desktop installations, users can add the published repository as a marketplace, then select Brilliant Simplicity in the Plugins Directory. Codex CLI users can add it with `codex plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0`. Local installations and the universal public Plugins Directory are separate. Repository access does not confer an official ChatGPT mobile/web directory listing. See [OpenAI's packaging guide](https://developers.openai.com/plugins/build/plugins) and [installation and testing guide](https://developers.openai.com/plugins/deploy/connect-chatgpt). Follow [INSTALL.md](INSTALL.md) for details.
 

@@ -1,6 +1,6 @@
 ---
 name: recover-uncertain-action-state
-description: Use when a write, tool call, external action, transaction, or other persistent operation may have been interrupted, timed out, duplicated, or left without a trustworthy completion signal. This recovers one action's persisted state. If the larger uncertainty is what mission or work remains current rather than whether this action committed, this is not primarily an action-state recovery problem.
+description: "Use when a send, save, upload, payment, deployment, API call or other persistent action timed out, was interrupted, returned ambiguous confirmation or might have run twice. Establish what actually reached the receiver before retrying or claiming success or failure. This concerns one action's state, not which larger undertaking remains live."
 ---
 
 # Recover Uncertain Action State
