@@ -1,6 +1,6 @@
 ---
 name: realize-consequential-change
-description: "Use when preparing, making or assessing a consequential change—such as publishing, deleting, changing permissions, deploying or modifying shared records—and the actual target, authority, preservation, receiving state or intended effect matters; or when a successful operation may have left the intended condition unchanged. Distinguish preparation, commitment, arrival and observed effect without staging every ordinary edit. Uncertain commits and stale candidates have separate recovery skills."
+description: "Use when preparing to commit a consequential change to its actual destination or recipient, including changes requiring preservation of existing state or coherence across dependent receivers; or when a prepared result, completed operation or confirmation is being relied on to establish arrival, preservation or realized effect of a consequential change. Not routine low-risk edits; stale candidates and uncertain commits have distinct recovery skills."
 ---
 
 # Consequence and realized effect

@@ -1,6 +1,6 @@
 ---
 name: understand-how-things-work
-description: "Use when designing or diagnosing behavior that depends on interacting components, interfaces, state, timing, initialization, feedback or constraints; especially intermittent failures, integration seams, a fix that changed nothing, local success that may not extend to the whole, or a proposed intervention whose reach to the relevant mechanism is unestablished. Not generic explanation or ranking."
+description: "Use when designing or diagnosing behavior that depends on interacting components, interfaces, state, timing, initialization, feedback or constraints; especially intermittent failures, integration seams, a fix that changed nothing, an isolated result being relied on for joint functioning, or a proposed intervention that changes one part or condition to affect behavior elsewhere in the arrangement. Not generic explanation or ranking."
 ---
 
 # Mechanisms, interaction and change

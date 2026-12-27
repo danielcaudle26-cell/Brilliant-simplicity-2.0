@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "brilliant-simplicity",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "Portable support for recognizing consequential relationships, developing understanding, making worthwhile choices, acting with integrity, and learning from experience. Works with actual evidence, capabilities and authority without replacing independent judgment.",
   "author": {
     "name": "Daniel Caudle"

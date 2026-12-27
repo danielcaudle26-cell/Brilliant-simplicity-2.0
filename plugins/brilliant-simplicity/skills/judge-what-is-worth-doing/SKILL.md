@@ -1,6 +1,6 @@
 ---
 name: judge-what-is-worth-doing
-description: "Use when choosing the next investment of effort after a result, discovery or changed dependency, including when considering an untried avenue after a search yields no new lead. What could the next result change? Also use for consequential choices between inquiry, action and stopping. Judge what is preferable, not merely defensible; uncertainty need not prevent a justified choice. Not routine choice or mandatory comparison."
+description: "Use when considering a separate project or extra deliverable to reach an existing goal, or adding another round of refinement or testing before using a result. Also use when options differ materially in cost, consequences or commitments, or when deciding whether to continue, change course or stop after a result or changed conditions, including trying another avenue after a search yields no new lead. Following an agreed step alone needs no comparison."
 ---
 
 # Possibility, value and choice

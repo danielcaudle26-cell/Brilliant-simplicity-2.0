@@ -1,6 +1,6 @@
 ---
 name: find-what-can-contribute
-description: "Use when a meaningful possibility or needed operation lies beyond the means presently recognized, or the current tools or approach may not reach what the work needs: a missing capability, unfamiliar method, source, specialist or means of doing something that seems impossible or unnecessarily difficult. Look for what could contribute before repeatedly trying inadequate means, even before failure. Select by actual function, fit and authority, not novelty. Not routine use of adequate known means."
+description: "Use when a needed operation or emerging possibility has no known means yet, when the current approach cannot reach, read, distinguish or do something the result depends on, or when an encountered capability offers a function relevant to a live need beyond the operation already underway. Ordinary use of a known, adequate method needs no extra search."
 ---
 
 # Function and capability

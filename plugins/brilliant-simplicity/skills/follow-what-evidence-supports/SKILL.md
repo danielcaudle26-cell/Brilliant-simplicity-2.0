@@ -1,6 +1,6 @@
 ---
 name: follow-what-evidence-supports
-description: "Use when a surprising success or failure, conflicting results, a test or incident, changed premises, unequal exposure or selection effects could change what may legitimately be concluded or relied upon—especially when 'it worked,' 'it's fine' or a cause is inferred beyond observation. Distinguish observation, explanation and warranted reliance. Not routine fact lookup or mechanism diagnosis by itself."
+description: "Use when relying on older information as current, partial results as complete, or a finding beyond the conditions observed. Also use when conflicting sources or a correction bear on a claim or decision, when a consequential conclusion depends on tests, surprising outcomes, missing reports, uneven coverage or apparent independent agreement, or when the question may have no definite answer under its stated conditions. A straightforward lookup alone needs no review."
 ---
 
 # Evidence and what follows

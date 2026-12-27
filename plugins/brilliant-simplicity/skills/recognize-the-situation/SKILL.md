@@ -1,6 +1,6 @@
 ---
 name: recognize-the-situation
-description: "Use when choosing a next step that answers a recent question but may leave the governing request untouched, when a correction challenges the meaning of an earlier interpretation, or when an unexpected result, familiar relationship in unfamiliar circumstances, proposed fix or emerging possibility could change what the work is actually about. Recognize the consequential pattern before settling on a response. A genuine change of direction is not drift. Not a universal first step or a reason to invent ambiguity."
+description: "Use when parts that work separately must work together, when a local fix is proposed for a wider problem or a local success is taken as success for the whole. Also use when a result or correction conflicts with what the current explanation predicts, or a familiar pattern appears under materially different conditions. Listing observations alone needs no review."
 ---
 
 # Recognition and bearing

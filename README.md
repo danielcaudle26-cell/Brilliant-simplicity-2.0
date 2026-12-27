@@ -1,4 +1,4 @@
-# Brilliant Simplicity 2.1.0 — Uncommon Sense
+# Brilliant Simplicity 2.1.1 — Uncommon Sense
 
 A free, portable collection of 12 skills for AI-assisted understanding, judgment, action and learning. The skills support independent reasoning, not a compulsory workflow. No external server, separate account, or other plugin is required by these skills.
 
@@ -8,7 +8,7 @@ The collection includes recognizing consequential relationships, following evide
 
 Brilliant Simplicity emerged from practical collaboration and has shown useful contributions in that setting. It is not a guarantee of correct results or an established improvement in every task or model. Ordinary reasoning is often enough; the skills are available when they can contribute.
 
-**Release status:** Version 2.1.0 incorporates refined recognition cues and skill understanding developed through practical work and cross-platform review. Independent native recruitment and desktop installation remain unverified.
+**Release status:** Version 2.1.1 refines ten skill activation descriptions through practical work and cross-platform review; all twelve skill bodies are unchanged. Independent native recruitment and desktop installation remain unverified.
 
 ## Installation
 

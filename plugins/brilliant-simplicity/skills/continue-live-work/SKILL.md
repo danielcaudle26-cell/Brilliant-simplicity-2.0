@@ -1,6 +1,6 @@
 ---
 name: continue-live-work
-description: "Use when a step is complete but the requested result remains outstanding and a further authorized step is available now; or when earlier work is being taken up again and its state or direction may have changed. Recover the actual undertaking rather than the last suggested step or restarting. Not needed for clear ordinary continuation; uncertain commits and material context crossings have distinct skills."
+description: "Use when a response or handback is forming after an intermediate result while a recognizable, authorized next contribution to the same undertaking remains attainable; or when resuming interrupted, handed-off or corrected work with earlier and later directions, results or open branches to reconcile. Not ordinary uninterrupted continuation or a genuine stopping boundary. Uncertain commits and material context crossings have distinct skills."
 ---
 
 # Continue Live Work

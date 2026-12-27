@@ -1,6 +1,6 @@
 ---
 name: release-working-scaffolding
-description: "Use when a scratch file, safety copy, draft, duplicate, staging artifact or investigation surface may have finished its job and could be retired, archived, deleted or set down. Check whether it still uniquely carries evidence, provenance, authority, dependencies, unresolved understanding, recovery value or a route later work would lose; verify faithful arrival at the receiving owner before release. Do not retain everything automatically; reconcile still-needed stale changes rather than release them."
+description: "Use when deciding whether to keep, archive or delete working notes, temporary files or older copies after use, or when later work still points to temporary material after the result has reached its destination. Skip cleanup already established as safe for the material in question. This skill does not authorize deletion."
 ---
 
 # Release Working Scaffolding

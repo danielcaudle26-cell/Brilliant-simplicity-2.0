@@ -1,6 +1,6 @@
 ---
 name: learn-from-encounters
-description: "Use when a correction, unexpected result, discovery, comparison or ordinary encounter reveals a relationship with implications beyond its immediate circumstances, even while understanding is still developing. Carry forward the useful relationship and its limits, not a rote rule or a claim of persistent memory. Preserve it durably only where a real permitted receiving home exists. Not automatic retrospection or routine note-taking."
+description: "Use when a correction, unexpected result or discovery bears on an established lesson, practice or other cases beyond the immediate encounter; when bringing earlier learning to a situation with materially different conditions; or when findings from separately pursued undertakings bear on the same open question or shared relationship in current work. Not routine recall, source collection, note-taking or automatic retrospection."
 ---
 
 # Learning, integration and recognition

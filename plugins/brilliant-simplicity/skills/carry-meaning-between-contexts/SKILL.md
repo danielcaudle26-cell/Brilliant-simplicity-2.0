@@ -1,6 +1,6 @@
 ---
 name: carry-meaning-between-contexts
-description: "Use when handing work between agents or sessions, briefing a recipient, summarizing a source others will rely on, compacting context or moving material across files or services, where meaning, purpose, identity, provenance, scope, caveats or recoverable depth could materially affect later understanding or judgment. Preserve what the receiver actually needs. Not routine communication or transfer without material loss."
+description: "Use when handing work to another agent or session, briefing someone or condensing context for later use, especially when the next person or agent will rely on the summary without the original reasoning in view. Also use when choosing labels, metaphors or an arrangement to convey how something works, what is allowed or what has been decided. Ordinary polishing or copying unchanged text alone needs no review."
 ---
 
 # Meaning, expression and continuity across contexts
