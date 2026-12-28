@@ -1,0 +1,13 @@
+{
+  "name": "brilliant-simplicity",
+  "owner": {
+    "name": "Daniel Caudle"
+  },
+  "plugins": [
+    {
+      "name": "brilliant-simplicity",
+      "source": "./plugins/brilliant-simplicity",
+      "description": "Independent situational support for understanding, judgment, action and learning."
+    }
+  ]
+}

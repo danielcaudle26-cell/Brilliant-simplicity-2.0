@@ -12,7 +12,11 @@ Brilliant Simplicity emerged from practical collaboration and has shown useful c
 
 ## Installation
 
-The repository is arranged as a Codex local marketplace. On supported desktop installations, users can add the published repository as a marketplace, then select Brilliant Simplicity in the Plugins Directory. Codex CLI users can add it with `codex plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0`. Local installations and the universal public Plugins Directory are separate. Repository access does not confer an official ChatGPT mobile/web directory listing. See [OpenAI's packaging guide](https://developers.openai.com/plugins/build/plugins) and [installation and testing guide](https://developers.openai.com/plugins/deploy/connect-chatgpt). Follow [INSTALL.md](INSTALL.md) for details.
+- **Claude Code:** `/plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0` then `/plugin install brilliant-simplicity@brilliant-simplicity`.
+- **Codex:** `codex plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0`, then use the supported plugin installation surface.
+- **Other Agent Skills hosts:** [download the repository ZIP](https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/archive/refs/heads/main.zip), extract it, and import or copy the twelve folders under `plugins/brilliant-simplicity/skills/` according to your host's instructions.
+
+See [INSTALL.md](INSTALL.md) for details, including manual installation and verification. Native installation and automatic skill recruitment remain unverified. This is not an official ChatGPT mobile/web directory listing.
 
 ## Purpose, licensing and feedback
 

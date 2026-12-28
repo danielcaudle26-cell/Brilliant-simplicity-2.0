@@ -1,8 +1,29 @@
 # Installation
 
+Brilliant Simplicity is a free collection of twelve Agent Skills. The same skill files are used across hosts; no remote server, API key or executable script is supplied. Host access and permissions still apply.
+
+## Claude Code
+
+In Claude Code:
+
+```text
+/plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0
+/plugin install brilliant-simplicity@brilliant-simplicity
+```
+
+The root `.claude-plugin/marketplace.json` points to the plugin directory, which contains its Claude manifest and twelve skills. Start a new session if required by the host. See [Claude Code plugin marketplaces](https://code.claude.com/docs/en/plugin-marketplaces).
+
+## Portable download and manual installation
+
+[Download the repository ZIP](https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/archive/refs/heads/main.zip) or clone the repository. Extract it and locate `plugins/brilliant-simplicity/skills/`. Each of the twelve subfolders contains a SKILL.md; keep the complete folders, including any references. For Claude Code, a manual alternative is to copy those folders into `~/.claude/skills/` (personal) or `.claude/skills/` (project). For other Agent Skills-compatible hosts, use their documented skill import or discovery directory. Do not assume every host scans nested plugin directories or supports automatic recruitment. See [Agent Skills specification](https://agentskills.io/specification).
+
+## Verification
+
+Check that the host discovers all twelve skills. Try an ordinary task and a task where a relevant skill could help, without naming the skill. Separately test explicit invocation if supported. Installation, discovery, automatic recruitment and useful contribution are distinct outcomes. These routes have been structurally prepared but native host installation and automatic recruitment have not yet been verified. No paid testing is required by the project.
+
 This is a repository-based distribution, not an official public ChatGPT Plugin Directory listing. The original icon has been recovered and included. A successful desktop installation check remains outstanding.
 
-## Supported desktop route
+## OpenAI desktop route
 
 Prerequisites: a supported ChatGPT desktop / Codex environment, permission to add local marketplaces, and access to the published repository.
 
