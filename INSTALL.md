@@ -13,6 +13,26 @@ In Claude Code:
 
 The root `.claude-plugin/marketplace.json` points to the plugin directory, which contains its Claude manifest and twelve skills. Start a new session if required by the host. See [Claude Code plugin marketplaces](https://code.claude.com/docs/en/plugin-marketplaces).
 
+## GitHub Copilot CLI
+
+```sh
+copilot plugin marketplace add danielcaudle26-cell/Brilliant-simplicity-2.0
+copilot plugin install brilliant-simplicity@brilliant-simplicity
+```
+
+Copilot CLI recognizes the existing Claude marketplace catalog and the Agent Plugins 1.0 root manifest. See [GitHub's plugin reference](https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-plugin-reference). No separate copy of the skills is needed.
+
+## Cursor and other compatible agents (Skills CLI)
+
+With Node.js/npm available, the optional third-party [Skills CLI](https://github.com/vercel-labs/skills) can import the shared skill directory. Preview before installing:
+
+```sh
+npx skills add https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/tree/main/plugins/brilliant-simplicity/skills --list
+npx skills add https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/tree/main/plugins/brilliant-simplicity/skills
+```
+
+Expect twelve skills in the preview. Select the desired agents and scope interactively; for Cursor specifically, append `-a cursor`. If discovery differs, use the manual route below. The installer is external to Brilliant Simplicity and its execution is optional. This route is documented from the installer's supported source formats, not a completed runtime test.
+
 ## Portable download and manual installation
 
 [Download the repository ZIP](https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/archive/refs/heads/main.zip) or clone the repository. Extract it and locate `plugins/brilliant-simplicity/skills/`. Each of the twelve subfolders contains a SKILL.md; keep the complete folders, including any references. For Claude Code, a manual alternative is to copy those folders into `~/.claude/skills/` (personal) or `.claude/skills/` (project). For other Agent Skills-compatible hosts, use their documented skill import or discovery directory. Do not assume every host scans nested plugin directories or supports automatic recruitment. See [Agent Skills specification](https://agentskills.io/specification).
