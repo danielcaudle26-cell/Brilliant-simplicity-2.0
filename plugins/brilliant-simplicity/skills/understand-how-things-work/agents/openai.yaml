@@ -1,0 +1,6 @@
+interface:
+  display_name: Understand How Things Work
+  short_description: Investigate interacting mechanisms
+  default_prompt: Examine components, interfaces, state, timing and reach when a local success or attempted fix does not explain the whole behavior.
+policy:
+  allow_implicit_invocation: true

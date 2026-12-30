@@ -1,6 +1,12 @@
 # Installation
 
-Brilliant Simplicity is a free collection of twelve Agent Skills. The same skill files are used across hosts; no remote server, API key or executable script is supplied. Host access and permissions still apply.
+Brilliant Simplicity is a free collection of twelve Agent Skills accompanied by the independent multilingual Cerebellum. The same skill files are used across hosts; no remote server or API key is required. A separate optional read-only startup script is included for compatible OpenAI hosts. Host access and permissions still apply.
+
+## Cerebellum alone, skills alone, or both
+
+- **Cerebellum alone:** Download [Cerebellum.md](plugins/brilliant-simplicity/Cerebellum.md), keeping the multilingual text and mathematics intact. Supply the entire document in the agent's initial working context, for example in standing agent instructions or as an opening message where all of the text is accessible. Keep it available throughout the work and restore its availability after context loss as needed.
+- **Skills alone:** Import the twelve complete skill folders as described below. No Cerebellum or startup script is required.
+- **Both:** Install the skills and supply the Cerebellum independently. Compatible OpenAI execution hosts have an additional startup route described below. For Claude Code, Copilot, Cursor, Grok and other hosts, use the direct-text route unless their own startup integration is established. None needs a Skyrim system or a separate plugin.
 
 ## Claude Code
 
@@ -39,7 +45,7 @@ Expect twelve skills in the preview. Select the desired agents and scope interac
 
 ## Verification
 
-Check that the host discovers all twelve skills. Try an ordinary task and a task where a relevant skill could help, without naming the skill. Separately test explicit invocation if supported. Installation, discovery, automatic recruitment and useful contribution are distinct outcomes. These routes have been structurally prepared but native host installation and automatic recruitment have not yet been verified. No paid testing is required by the project.
+Check that the host discovers all twelve skills and, if using the Cerebellum, that the complete text is actually available in the working context. Installation, discovery, startup delivery, skill recruitment and useful contribution are distinct outcomes. The private source and public package have been compared, and the startup loader produces the exact approved document in local, non-model checks. Live startup delivery and native host installation remain unverified. Ordinary work may reveal useful contributions or failures; there is no requirement to construct tests or pay for testing.
 
 This is a repository-based distribution, not an official public ChatGPT Plugin Directory listing. The original icon has been recovered and included. A successful desktop installation check remains outstanding.
 
@@ -50,7 +56,15 @@ Prerequisites: a supported ChatGPT desktop / Codex environment, permission to ad
 1. Clone or download and extract the repository into a local folder. Open the folder as a trusted project if appropriate.
 2. The catalog is `.agents/plugins/marketplace.json`; its source points to `./plugins/brilliant-simplicity`. No manual editing is intended.
 3. Restart the desktop app, select the Brilliant Simplicity marketplace in the Plugins Directory, and install the plugin if the host offers it.
-4. Start a new conversation with the plugin enabled. Try a task where weighing evidence or developing understanding genuinely matters. Also try an ordinary task that does not need specialized support. Check actual useful behavior, not merely whether a skill is named.
+4. Start a new conversation with the plugin enabled. If using the Cerebellum, follow the startup instructions below. Skill discovery and startup context should be verified separately.
+
+## Optional OpenAI startup loading
+
+The public plugin declares `./hooks/openai-session-start.json` in the portable and Codex manifests. The distinct filename avoids automatically registering an OpenAI-specific hook on Claude Code. The read-only Python script reads the adjacent complete Cerebellum and returns it as SessionStart additional context. It does not send data, write files, or invoke a model.
+
+On a supported OpenAI execution environment, ensure Python 3 and the installed plugin files are available. Review the hook configuration and script, and explicitly trust the hook through the host's supported trust mechanism if you want it to run. A compatible runtime can call it at startup, resume, clear and compaction. Do not bypass trust. Verify actual full context delivery in the host; fallback to direct text if the host cannot supply it. Installing the plugin on the web does not itself deploy its hook script.
+
+Reference: [OpenAI plugin packaging and lifecycle hooks](https://developers.openai.com/plugins/build/plugins).
 
 ## Codex CLI marketplace route
 
@@ -65,4 +79,4 @@ Use the supported desktop plugin installation surface for installation and testi
 
 Official instructions: https://developers.openai.com/plugins/build/plugins and https://developers.openai.com/plugins/deploy/connect-chatgpt.
 
-No remote MCP server, API key, paid service or executable script is supplied by Brilliant Simplicity. Host subscriptions, permissions and settings still apply. We have not yet tested this distribution on a desktop host. Mobile/web directory installation is not established through this route.
+No remote MCP server, API key or paid service is supplied by Brilliant Simplicity. The optional OpenAI startup script is the only new executable component. Host subscriptions, permissions and settings still apply. We have not yet tested this distribution on a desktop host. Mobile/web directory installation is not established through this route.

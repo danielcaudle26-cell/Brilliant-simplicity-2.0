@@ -7,11 +7,12 @@
     "developerName": "Daniel Caudle",
     "displayName": "Brilliant Simplicity",
     "logo": "./assets/brilliant-simplicity-icon.png",
-    "longDescription": "Brilliant Simplicity 2.0 \u2014 Uncommon Sense brings understanding, judgment, action and learning together through the relationships that matter in present work. Familiar patterns can make unfamiliar possibilities recognizable without importing unsupported explanations. Relevant depth becomes available by condition and recedes when it has contributed. No other plugin or working environment is required; actual facts, permissions, tools, continuity and decisions retain their standing.",
+    "longDescription": "Brilliant Simplicity 2.0 \u2014 Uncommon Sense brings understanding, judgment, action and learning together through the relationships that matter in present work. Familiar patterns can make unfamiliar possibilities recognizable without importing unsupported explanations. Relevant depth becomes available by condition and recedes when it has contributed. No other plugin or working environment is required; actual facts, permissions, tools, continuity and decisions retain their standing. The independent Cerebellum accompanies the twelve specialist skills as resident working material where the host supports startup context; otherwise it can be supplied directly.",
     "shortDescription": "Uncommon Sense"
   },
+  "hooks": "./hooks/openai-session-start.json",
   "name": "brilliant-simplicity",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "description": "Portable support for recognizing consequential relationships, developing understanding, making worthwhile choices, acting with integrity, and learning from experience. Works with actual evidence, capabilities and authority without replacing independent judgment.",
   "author": {
     "name": "Daniel Caudle"

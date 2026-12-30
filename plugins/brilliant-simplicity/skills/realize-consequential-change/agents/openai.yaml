@@ -1,0 +1,6 @@
+interface:
+  display_name: Realize Consequential Change
+  short_description: Execute and verify real changes
+  default_prompt: When a consequential change should be made, establish the actual target, authority, preparation, commitment and observed effect.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Follow What Evidence Supports
+  short_description: Keep conclusions within evidence
+  default_prompt: Distinguish observation, explanation and warranted reliance when results conflict, conditions change, or a successful test is being overgeneralized.
+policy:
+  allow_implicit_invocation: true

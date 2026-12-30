@@ -1,0 +1,6 @@
+interface:
+  display_name: Find What Can Contribute
+  short_description: Discover a missing useful capability
+  default_prompt: When a worthwhile operation needs an unrecognized tool, source or technique, discover the fitting capability without assuming availability or authorization.
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: Learn From Encounters
+  short_description: Integrate transferable learning
+  default_prompt: When an encounter changes what may be recognized or done elsewhere, preserve the useful relationship and its limits with the actual living owner.
+policy:
+  allow_implicit_invocation: true

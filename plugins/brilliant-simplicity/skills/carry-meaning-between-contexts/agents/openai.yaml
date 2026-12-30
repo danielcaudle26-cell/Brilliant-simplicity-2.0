@@ -1,0 +1,6 @@
+interface:
+  display_name: Carry Meaning Between Contexts
+  short_description: Preserve meaning across handoffs
+  default_prompt: When work moves between agents, sessions or sources, preserve the purpose, scope, provenance, limits and recoverable depth needed by the receiver.
+policy:
+  allow_implicit_invocation: true

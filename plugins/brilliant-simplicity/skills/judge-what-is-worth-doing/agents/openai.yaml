@@ -1,0 +1,6 @@
+interface:
+  display_name: Judge What Is Worth Doing
+  short_description: Choose consequential worthwhile action
+  default_prompt: When competing directions carry material consequences, compare what matters and choose without turning every simple task into a decision exercise.
+policy:
+  allow_implicit_invocation: true
