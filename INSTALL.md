@@ -2,6 +2,18 @@
 
 Brilliant Simplicity is a free collection of twelve Agent Skills accompanied by the independent multilingual Cerebellum. The same skill files are used across hosts; no remote server or API key is required. A separate optional read-only startup script is included for compatible OpenAI hosts. Host access and permissions still apply.
 
+## An installation note
+
+Brilliant Simplicity brings together two independent capabilities: the Cerebellum (common sense) and twelve specialist skills (uncommon sense).
+
+Installing the plugin makes both available in the package, but your AI platform determines how they are received.
+
+Some platforms support automatic startup context loading. Others require you to provide the complete reading separately as standing working context.
+
+If the Cerebellum has not been loaded automatically, ask your Agent to help establish it using the capabilities of your particular platform. The [complete Cerebellum is also available independently](https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/blob/v2.2.0/plugins/brilliant-simplicity/Cerebellum.md). Verify that the complete reading is available; platform instruction limits and automatic delivery may vary.
+
+The Cerebellum is intended to remain present throughout the work, while the twelve specialist skills are available to be recruited when relevant.
+
 ## Cerebellum alone, skills alone, or both
 
 - **Cerebellum alone:** Download [Cerebellum.md](plugins/brilliant-simplicity/Cerebellum.md), keeping the multilingual text and mathematics intact. Supply the entire document in the agent's initial working context, for example in standing agent instructions or as an opening message where all of the text is accessible. Keep it available throughout the work and restore its availability after context loss as needed.
