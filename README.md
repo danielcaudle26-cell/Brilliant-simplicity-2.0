@@ -2,6 +2,18 @@
 
 A free, portable collection of 12 skills for AI-assisted understanding, judgment, action and learning, accompanied by the independent multilingual Cerebellum. The skills support independent reasoning, not a compulsory workflow. No external server, separate account, or other plugin is required by these skills.
 
+## An installation note
+
+Brilliant Simplicity brings together two independent capabilities: the Cerebellum (common sense) and twelve specialist skills (uncommon sense).
+
+Installing the plugin makes both available in the package, but your AI platform determines how they are received.
+
+Some platforms support automatic startup context loading. Others require you to provide the complete reading separately as standing working context.
+
+If the Cerebellum has not been loaded automatically, ask your Agent to help establish it using the capabilities of your particular platform. The [complete Cerebellum is also available independently](https://github.com/danielcaudle26-cell/Brilliant-simplicity-2.0/blob/v2.2.0/plugins/brilliant-simplicity/Cerebellum.md). Verify that the complete reading is available; platform instruction limits and automatic delivery may vary.
+
+The Cerebellum is intended to remain present throughout the work, while the twelve specialist skills are available to be recruited when relevant.
+
 ## What it offers
 
 The collection includes recognizing consequential relationships, following evidence, understanding mechanisms, judging worthwhile actions, finding useful capabilities, carrying meaning between contexts, continuing live work, learning from encounters, realizing consequential change, rebasing stale mutations, recovering uncertain action state, and releasing finished scaffolding.
